@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Coffee Meet - Home</title>
+    <style>
+        body { font-family: sans-serif; background-color: white; color: black; margin: 0; }
+        header { background-color: chocolate; color: white; padding: 20px; text-align: center; }
+        main { display: flex; padding: 20px; }
+        aside { width: 25%; border-right: 2px solid brown; padding-right: 15px; }
+        .content-area { width: 75%; padding-left: 20px; }
+        
+        /* Item Box Styling */
+        .coffee-link { text-decoration: none; color: inherit; display: block; margin-bottom: 15px; }
+        .coffee-item { border: 1px solid tan; padding: 15px; transition: 0.3s; cursor: pointer; }
+        .coffee-item:hover { background-color: #fdf5e6; border-color: chocolate; }
+        
+        .item-title { font-size: 1.2em; font-weight: bold; margin: 0; }
+        .price { color: darkgreen; font-weight: bold; float: right; }
+    </style>
+</head>
+<body>
+
+    <header>
+        <p>COFFEE MEET</p>
+        <h1>COFFEE MEET</h1>
+    </header>
+
+    <main>
+        <aside>
+            <h2>Categories</h2>
+            <ul>
+                <li>Espresso</li>
+                <li>Latte</li>
+                <li>Cappuccino</li>
+                <li>Cold Coffee</li>
+                <li>Mocha</li>
+            </ul>
+            <h2>Cart</h2>
+            <p>No items in cart</p>
+        </aside>
+
+        <section class="content-area">
+            <h2>Our Menu</h2>
+            <p>Click an item to see details and purchase.</p>
+
+            <!-- Links to the details page -->
+            <a href="item-details.html?item=Espresso&price=3.00" class="coffee-link">
+                <div class="coffee-item">
+                    <span class="price">$3.00</span>
+                    <p class="item-title">Espresso</p>
+                    <p>Strong and bold coffee.</p>
+                </div>
+            </a>
+
+            <a href="item-details.html?item=Latte&price=4.50" class="coffee-link">
+                <div class="coffee-item">
+                    <span class="price">$4.50</span>
+                    <p class="item-title">Latte</p>
+                    <p>Creamy coffee with milk.</p>
+                </div>
+            </a>
+
+            <a href="item-details.html?item=Cappuccino&price=4.00" class="coffee-link">
+                <div class="coffee-item">
+                    <span class="price">$4.00</span>
+                    <p class="item-title">Cappuccino</p>
+                    <p>Rich foam with espresso.</p>
+                </div>
+            </a>
+
+            <a href="item-details.html?item=Cold+Brew&price=5.00" class="coffee-link">
+                <div class="coffee-item">
+                    <span class="price">$5.00</span>
+                    <p class="item-title">Cold Brew</p>
+                    <p>Chilled and refreshing coffee.</p>
+                </div>
+            </a>
+
+            <a href="item-details.html?item=Mocha&price=4.75" class="coffee-link">
+                <div class="coffee-item">
+                    <span class="price">$4.75</span>
+                    <p class="item-title">Mocha</p>
+                    <p>Coffee mixed with chocolate flavor.</p>
+                </div>
+            </a>
+        </section>
+    </main>
+
+</body>
+</html>

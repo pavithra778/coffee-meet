@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Item Details - Coffee Meet</title>
+    <style>
+        body { font-family: sans-serif; display: flex; justify-content: center; align-items: center; height: 100vh; margin: 0; background-color: #f9f9f9; }
+        .detail-card { background: white; padding: 40px; border: 2px solid chocolate; border-radius: 8px; width: 400px; text-align: center; box-shadow: 0 4px 10px rgba(0,0,0,0.1); }
+        h1 { color: chocolate; margin-top: 0; }
+        .price-tag { font-size: 1.5em; color: darkgreen; font-weight: bold; margin-bottom: 20px; }
+        .description { color: #666; margin-bottom: 30px; line-height: 1.5; }
+        
+        /* Buttons */
+        .btn { padding: 12px 25px; font-size: 1em; font-weight: bold; border: none; border-radius: 4px; cursor: pointer; width: 100%; margin-bottom: 10px; }
+        .add-btn { background-color: tan; color: black; }
+        .buy-btn { background-color: brown; color: white; }
+        .back-link { display: block; margin-top: 15px; color: chocolate; text-decoration: none; font-size: 0.9em; }
+    </style>
+</head>
+<body>
+
+    <div class="detail-card">
+        <h1 id="itemName">Coffee Item</h1>
+        <div class="price-tag" id="itemPrice">$0.00</div>
+        
+        <p class="description">
+            This is a premium blend, roasted to perfection. Enjoy the rich aroma and smooth finish of our signature coffee.
+        </p>
+
+        <button class="btn add-btn" onclick="alert('Added to cart!')">Add to Cart</button>
+        <button class="btn buy-btn" onclick="alert('Proceeding to checkout...')">Buy Now</button>
+
+        <a href="index.html" class="back-link">← Back to Menu</a>
+    </div>
+
+    <!-- Small script to update the text based on what you clicked -->
+    <script>
+        const params = new URLSearchParams(window.location.search);
+        if(params.has('item')) document.getElementById('itemName').innerText = params.get('item');
+        if(params.has('price')) document.getElementById('itemPrice').innerText = '$' + params.get('price');
+    </script>
+
+</body>
+</html>

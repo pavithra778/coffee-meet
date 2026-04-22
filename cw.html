@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Coffee Shop</title>
+    <style>
+        body {
+            font-family: sans-serif;
+            background-color: white;
+            color: black;
+            margin: 0;
+        }
+
+        header {
+            background-color: chocolate;
+            color: white;
+            padding: 20px;
+            text-align: center;
+        }
+
+        main {
+            display: flex;
+            padding: 20px;
+        }
+
+        aside {
+            width: 25%;
+            border-right: 2px solid brown;
+            padding-right: 15px;
+        }
+
+        .content-area {
+            width: 75%;
+            padding-left: 20px;
+        }
+
+        .coffee-item {
+            border: 1px solid tan;
+            margin-bottom: 10px;
+            padding: 10px;
+            background-color: white;
+            cursor: pointer;
+        }
+
+        /* Styling the clickable title */
+        summary {
+            font-weight: bold;
+            font-size: 1.2em;
+            list-style: none; /* Removes the default arrow in some browsers */
+            color: brown;
+        }
+
+        .price {
+            font-weight: bold;
+            color: darkgreen;
+            float: right;
+        }
+
+        .details-box {
+            margin-top: 10px;
+            padding-top: 10px;
+            border-top: 1px dashed #ccc;
+            font-style: italic;
+            color: #555;
+        }
+       
+    </style>
+</head>
+<body>
+
+    <header>
+        <p>COFFEE MEET</p>
+        <h1>COFFEE MEET</h1>
+    </header>
+
+    <main>
+        <aside>
+            <h2>Categories</h2>
+            <ul>
+                <li><a href="#">Espresso</a></li>
+                <li><a href="#">Latte</a></li>
+                <li><a href="#">Cappuccino</a></li>
+                <li><a href="#">Cold Coffee</a></li>
+                <li><a href="#">Mocha</a></li>
+            </ul>
+
+            <h2>Cart</h2>
+            <p>No items in cart</p>
+            <p><a href="#">View Cart</a></p>
+        </aside>
+
+        <section class="content-area">
+            <div>
+                <h2>Home Page</h2>
+                <p>Welcome to our coffee shop website. Click on an item to see its description!</p>
+            </div>
+
+            <section>
+                <h2>Types of Coffee</h2>
+
+                <!-- Each item is now inside a <details> tag -->
+                <details class="coffee-item">
+                    <summary>Espresso <span class="price">$3.00</span></summary>
+                    <div class="details-box">
+                        <p>Strong and bold coffee. Made by forcing a small amount of nearly boiling water under pressure through finely-ground coffee beans.</p>
+                    </div>
+                </details>
+
+                <details class="coffee-item">
+                    <summary>Latte <span class="price">$4.50</span></summary>
+                    <div class="details-box">
+                        <p>Creamy coffee with milk. A coffee drink made with espresso and steamed milk, usually topped with a thin layer of foam.</p>
+                    </div>
+                </details>
+
+                <details class="coffee-item">
+                    <summary>Cappuccino <span class="price">$4.00</span></summary>
+                    <div class="details-box">
+                        <p>Rich foam with espresso. Traditionally prepared with equal parts double espresso, steamed milk, and steamed milk foam on top.</p>
+                    </div>
+                </details>
+
+                <details class="coffee-item">
+                    <summary>Cold Brew <span class="price">$5.00</span></summary>
+                    <div class="details-box">
+                        <p>Chilled and refreshing coffee. Steeped in cool water for 12 to 24 hours to create a smooth, low-acid concentrate.</p>
+                    </div>
+                </details>
+
+                <details class="coffee-item">
+                    <summary>Mocha <span class="price">$4.75</span></summary>
+                    <div class="details-box">
+                        <p>Coffee mixed with chocolate flavor. A chocolate-flavored variant of a caffè latte, perfect for those with a sweet tooth.</p>
+                    </div>
+                </details>
+
+            </section>
+        </section>
+    </main>
+
+</body>
+</html>
